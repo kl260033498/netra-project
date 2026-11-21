@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+	
+    background: #08111f;
+    color: #edf4ff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+.top-header
+{
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    padding: 15px 4%;
+    background-color: #111f34;
+    color: white;
+    border-bottom:  1px solid #2a3d59;
+    gap: 20px;
+}
+.banner{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logo{
+    background: #287ee8;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.banner h1{
+    color: #54a5ff;
+    letter-spacing: 3px;
+}
+
+.banner p{
+    color: #91a8c5;
+    font-size: 9px;
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+}
+
+nav a{
+    color: #aebed3;
+    text-decoration: none;
+}
+
+nav a:hover
+{
+color: #54a5ff;
+}
+
+.system-time
+{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #39d6a0;
+    font-size: 11px;
+}
+.online-dot
+{
+width: 9px;
+height: 9px;
+background: #39d6a0;
+border-radius: 50%;
+}
+#clock{
+    color: white;
+    margin-left: 10px;
+    font-family: momospace;
+}
+button{
+    background: #287ee8;
+    border: 0;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+cursor: pointer;
+font-weight: bold;
+}
+button:hover{
+    background: #1765c3;
+}
+button, input, select{
+    font-family:inherit;
+}
